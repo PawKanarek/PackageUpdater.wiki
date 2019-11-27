@@ -1,5 +1,4 @@
-Welcome to the PackageUpdater wiki!
-Roadmap
+Welcome to the PackageUpdater Roadmap!
 ------
 TODO: 
-Make it case insensitve
+Make it case insensitve - Done
